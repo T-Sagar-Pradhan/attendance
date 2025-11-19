@@ -1,0 +1,36 @@
+T SAGAR PRADHAN
+Bhubaneswar, India | +91-7735486972 | tsagar5555@gmail.com | linkedin.com/in/t-sagar-pradhan-530036300
+
+PROFESSIONAL SUMMARY
+Computer Science student specializing in AI/ML and Data Analytics. Certified in Accenture Data Analytics and Infosys AI. Proven ability to build predictive models with 82-85% accuracy and full-stack applications serving 500+ users. Passionate about leveraging data-driven solutions for business impact.
+
+EDUCATION
+B.Tech in Computer Science and IT | Siksha 'O' Anusandhan University | CGPA: 8.2/10.0 | Expected: Jan 2027
+
+TECHNICAL SKILLS
+Languages: Python, JavaScript, SQL | AI/ML: TensorFlow, Scikit-learn, Pandas, NumPy | Analytics: Power BI, EDA, Feature Engineering | Web: Node.js, MongoDB, REST APIs | Tools: Git/GitHub, Jupyter, Agile
+
+EXPERIENCE
+AI Intern | Infosys Springboard | May 2024 - Present
+- Completed AI/ML training covering supervised/unsupervised learning and neural networks
+- Developed projects implementing classification algorithms and model optimization techniques
+
+PROJECTS
+Customer Purchase Pattern Analysis | Python, Scikit-learn, Power BI | Mar-Apr 2024
+- Analyzed 30,000+ e-commerce records achieving 82% accuracy in predicting user preferences
+- Created Power BI dashboards enabling data-driven marketing strategies
+
+Predictive Maintenance using IoT | TensorFlow, PCA | Jan-Feb 2024
+- Built Random Forest model with 85% precision predicting equipment failure 48 hours in advance
+- Applied PCA reducing dimensionality from 25 to 12 features while retaining 95% variance
+
+Bharasa - Service Connector Platform | Node.js, MongoDB | Oct 2023 - Present
+- Developed platform connecting 500+ users with verified service providers
+- Built scalable backend handling 1,000+ daily API requests with trust-based scoring system
+- Selected for university innovation program among 200+ startup ideas
+
+CERTIFICATIONS
+Accenture Data Analytics Professional (Nov 2024) | Infosys AI Internship (May 2024) | IIT Bhubaneswar Web Hackathon (Mar 2024)
+
+ACHIEVEMENTS
+Top 5% in college DSA contests | Selected for university innovation program | Built 5+ real-world AI/ML projects

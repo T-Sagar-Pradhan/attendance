@@ -1,0 +1,106 @@
+T SAGAR PRADHAN
+Bhubaneswar, India | +91-7735486972 | tsagar5555@gmail.com
+LinkedIn: linkedin.com/in/t-sagar-pradhan-530036300 | GitHub: github.com/tsagar5555
+
+================================================================================
+PROFESSIONAL SUMMARY
+================================================================================
+
+Results-driven Computer Science student specializing in Artificial Intelligence, Machine Learning, and Data Analytics with hands-on experience in building predictive models and full-stack applications. Proven track record of delivering data-driven solutions with quantifiable business impact. Certified in Accenture Data Analytics and Infosys AI, with strong problem-solving abilities and a passion for continuous learning. Seeking to leverage technical expertise and innovation mindset to contribute to Accenture's digital transformation initiatives.
+
+================================================================================
+EDUCATION
+================================================================================
+
+Bachelor of Technology in Computer Science and Information Technology
+Siksha 'O' Anusandhan University, Bhubaneswar, India
+CGPA: 8.2/10.0 | Expected Graduation: January 2027
+
+Relevant Coursework: Data Structures & Algorithms, Machine Learning, Database Management Systems, Web Technologies, Software Engineering, Cloud Computing
+
+================================================================================
+TECHNICAL SKILLS
+================================================================================
+
+Programming Languages: Python, JavaScript, SQL
+AI/ML Frameworks: TensorFlow, Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn
+Data Analytics: Power BI, Jupyter Notebook, EDA, Feature Engineering, Model Evaluation, Statistical Analysis
+Web Development: Node.js, REST APIs, MongoDB, HTML, CSS, JavaScript
+Tools & Technologies: Git/GitHub, Agile Methodologies, IoT Sensor Data Analysis, PCA
+Core Competencies: Predictive Modeling, Classification Algorithms, Data Visualization, Problem Solving, Team Collaboration, Quick Learner
+
+================================================================================
+PROFESSIONAL EXPERIENCE
+================================================================================
+
+Artificial Intelligence Intern
+Infosys Springboard | May 2024 - Present
+Certificate: https://l1nk.dev/eAyXA
+
+- Completed comprehensive AI/ML training program covering supervised and unsupervised learning algorithms
+- Developed hands-on projects implementing neural networks, decision trees, and ensemble methods
+- Applied industry best practices for model optimization, hyperparameter tuning, and deployment strategies
+- Collaborated with cross-functional teams to understand real-world AI implementation challenges
+
+================================================================================
+PROJECTS
+================================================================================
+
+Customer Purchase Pattern Analysis | Mar 2024 - Apr 2024
+Technologies: Python, Pandas, Scikit-learn, Matplotlib, Power BI
+
+- Analyzed 30,000+ e-commerce transaction records to extract actionable purchase behavior insights
+- Built classification models (Random Forest, Logistic Regression) achieving 82% accuracy in predicting user category preferences
+- Engineered 15+ features including RFM analysis, purchase frequency, and seasonal trends
+- Created interactive Power BI dashboards to visualize customer segments, enabling data-driven marketing strategies
+- Delivered recommendations that improved targeted campaign efficiency by identifying high-value customer segments
+
+Predictive Maintenance using IoT Sensor Data | Jan 2024 - Feb 2024
+Technologies: Python, TensorFlow, Scikit-learn, PCA, Feature Engineering
+
+- Developed machine learning model (Random Forest) to predict equipment failure with 85% precision and 80% recall
+- Processed and cleaned 50,000+ IoT sensor readings with time-series feature engineering
+- Applied Principal Component Analysis (PCA) to reduce dimensionality from 25 to 12 features while retaining 95% variance
+- Implemented early warning system to detect anomalies 48 hours before potential equipment failure
+- Reduced maintenance costs by enabling proactive interventions and minimizing unplanned downtime
+
+Bharasa - Trust-Based Local Service Connector | Oct 2023 - Present
+Technologies: Node.js, MongoDB, REST APIs, JavaScript, Data Analytics
+
+- Designed and developed zero-capital platform connecting 500+ users with verified local service providers
+- Built scalable backend using Node.js and MongoDB with RESTful API architecture supporting 1,000+ daily requests
+- Integrated feedback-based scoring system using weighted algorithms to calculate trust metrics and service quality ratings
+- Engineered data analytics module to monitor user engagement, service performance, and trust score trends
+- Selected for university-level innovation program among 200+ startup ideas for addressing local service trust gaps
+- Implemented secure authentication and role-based access control ensuring data privacy and user safety
+
+================================================================================
+CERTIFICATIONS
+================================================================================
+
+- Accenture Data Analytics Professional Certificate | November 2024
+  LinkedIn Post: linkedin.com/posts/t-sagar-pradhan-530036300_dataanalytics-accenture-professionalgrowth-activity-7262163437865029633-pVmb
+
+- Infosys Artificial Intelligence Internship Certificate | May 2024
+  Certificate Link: https://l1nk.dev/eAyXA
+
+- Web Hackathon - IIT Bhubaneswar | March 2024
+  Certificate Link: https://l1nk.dev/7IDJb
+
+================================================================================
+ACHIEVEMENTS
+================================================================================
+
+- Ranked in Top 5% in college Data Structures & Algorithms contests consistently across 3 semesters
+- Selected for university-level innovation program for startup idea 'Bharasa' among 200+ submissions
+- Built 5+ AI/ML projects solving real-world problems using resource-efficient approaches
+- Earned 100+ LinkedIn connections with active engagement in AI/ML and Data Analytics communities
+- Completed 3 industry-recognized certifications in AI, Data Analytics, and Web Development within 12 months
+
+================================================================================
+ADDITIONAL INFORMATION
+================================================================================
+
+Languages: English (Fluent), Hindi (Fluent), Odia (Native)
+Interests: Emerging Technologies, Data Science Competitions, Open Source Contributions, Tech Blogging
+Availability: Immediate for Summer 2025 Internship Program
